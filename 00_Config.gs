@@ -1,0 +1,11 @@
+const CONFIG = {
+
+  DRIVE_OBSERVACIONES:
+    "REEMPLAZAR_ID",
+  
+  DRIVEW_DOCS:
+    "REEMPLAZAR_ID",
+    
+  ID_SHEET:
+  "REEMPLAZAR_ID"  
+};
